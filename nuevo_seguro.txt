@@ -1,0 +1,2 @@
+Primera línea segura.
+Segunda línea segura.
